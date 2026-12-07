@@ -1,0 +1,3 @@
+main path at 1201 ns; echo 586 ns later at -19.7 dBc
+distance to reflection: 76.4 m (251 ft); resolution 0.64 m per sample
+median group delay 1.206 us; ripple -71 to 47 ns, period 1.71 MHz

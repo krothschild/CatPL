@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "CatPL: Companion Code and Data for Communications at the Physical Layer"
+authors:
+  - family-names: Rothschild
+    given-names: Keith Alan
+    orcid: "https://orcid.org/0009-0005-3840-0653"
+repository-code: "https://github.com/krothschild/CatPL"
+license: Apache-2.0
+version: "edition-1"
+preferred-citation:
+  type: book
+  title: "Communications at the Physical Layer: Modulation, Coding, Access Technologies and Network Evolution Planning"
+  authors:
+    - family-names: Rothschild
+      given-names: Keith Alan
+  year: 2027

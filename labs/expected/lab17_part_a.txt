@@ -1,0 +1,8 @@
+nodes over 70%: 43, over 80%: 21, over 90%: 13
+
+option                       median runway (yr)  share >= 4 yr
+no action                                   0.0             0%
+2-way split (60/40)                         1.3             0%
+3-way split (40/36/24)                      3.1             0%
+add spectrum (+50%)                         1.6             0%
+2-way split + spectrum                      3.9            49%

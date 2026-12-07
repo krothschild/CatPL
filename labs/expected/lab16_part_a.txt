@@ -1,0 +1,7 @@
+case                                      I (dBmV)     SNR  margin
+MoCA into own modem (same band)               18.5   -18.5   -51.5
+MoCA into neighbor, no POE filter              8.5    -8.5   -41.5
+MoCA into neighbor, 50 dB POE filter         -41.5    41.5     8.5
+LTE handset near loose connector             -10.5    10.5   -22.5
+LTE handset, good connectors                 -40.5    40.5     7.5
+Coupling loss needed for 33 dB: 102.55 dB

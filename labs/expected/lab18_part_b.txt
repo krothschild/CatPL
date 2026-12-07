@@ -1,0 +1,21 @@
+state                    DS exhausts US exhausts lasts until start next by
+A sub-split 1 GHz                1.3         0.0         0.0           0.0
+C mid-split                      1.3         7.6         1.3           0.5
+D MPEG-4 video                   4.7         7.6         4.7           4.0
+E 1.2 GHz                        6.8         7.6         6.8           6.0
+F high-split                     6.8        12.1         6.8           6.0
+G video to IP                    8.4        12.1         8.4           7.6
+H 1.8 GHz, ultra-high           10.1        15.1        10.1           9.3
+Incremental A-C-D-E-F-G-H
+  C mid-split              deploy  0.0  cost    55  runway  1.3 y  cost/runway-year   43.5
+  D MPEG-4 video           deploy  0.5  cost     5  runway  4.2 y  cost/runway-year    1.2
+  E 1.2 GHz                deploy  4.0  cost    85  runway  2.8 y  cost/runway-year   30.5
+  F high-split             deploy  6.0  cost    65  runway  0.8 y  cost/runway-year   86.7
+  G video to IP            deploy  6.0  cost     5  runway  2.3 y  cost/runway-year    2.1
+  H 1.8 GHz, ultra-high    deploy  7.6  cost   145  runway  2.5 y  cost/runway-year   58.9
+  total 360, NPV at 8%: 246.9
+Leapfrog A-F-G-H
+  F high-split             deploy  0.0  cost   130  runway  6.8 y  cost/runway-year   19.1
+  G video to IP            deploy  6.0  cost     5  runway  2.3 y  cost/runway-year    2.1
+  H 1.8 GHz, ultra-high    deploy  7.6  cost   145  runway  2.5 y  cost/runway-year   58.9
+  total 280, NPV at 8%: 213.8

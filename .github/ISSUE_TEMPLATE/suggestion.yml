@@ -1,0 +1,8 @@
+name: Suggestion
+description: An idea for a new exercise, notebook or dataset
+labels: [suggestion]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "Your suggestion and the chapter it relates to"}
+    validations: {required: true}

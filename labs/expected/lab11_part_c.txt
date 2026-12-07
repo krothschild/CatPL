@@ -1,0 +1,9 @@
+   912 MHz:   -0.3 dB, group delay  2.47 ns
+   960 MHz:   -0.4 dB, group delay  3.03 ns
+   990 MHz:   -0.0 dB, group delay  4.86 ns
+  1002 MHz:   -0.5 dB, group delay  5.51 ns
+  1020 MHz:   -3.0 dB, group delay  4.80 ns
+  1050 MHz:   -9.5 dB, group delay  2.43 ns
+  1100 MHz:  -19.2 dB, group delay  1.04 ns
+peak group delay 5.55 ns at 1005 MHz; variation across channel 4.56 ns
+subcarriers more than 10 dB down: 26.9% of the channel

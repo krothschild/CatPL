@@ -1,0 +1,5 @@
+echo  2 samples: MER  20.2 dB, channel-estimate accuracy  31.0 dB
+echo  6 samples: MER   9.6 dB, channel-estimate accuracy  13.0 dB
+echo 12 samples: MER   0.3 dB, channel-estimate accuracy   4.2 dB
+echo 24 samples: MER   0.7 dB, channel-estimate accuracy   4.9 dB
+pilot overhead = 26.6%; cyclic-prefix overhead = 20.0%

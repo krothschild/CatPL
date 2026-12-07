@@ -1,0 +1,9 @@
+burst  1: errors without interleaving  0, with interleaving  0
+burst  2: errors without interleaving  0, with interleaving  0
+burst  3: errors without interleaving  1, with interleaving  0
+burst  6: errors without interleaving  2, with interleaving  0
+burst 12: errors without interleaving  4, with interleaving  0
+burst 24: errors without interleaving  8, with interleaving  0
+burst 64: errors without interleaving 21, with interleaving  0
+burst 65: errors without interleaving 21, with interleaving  1
+burst 96: errors without interleaving 30, with interleaving 32

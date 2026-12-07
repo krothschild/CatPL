@@ -1,0 +1,15 @@
+name: Lab problem
+description: A lab does not run, or its output differs from the book
+labels: [lab]
+body:
+  - type: input
+    id: lab
+    attributes: {label: "Lab and part", placeholder: "Lab 16, part_b.py"}
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: "Operating system and Python version"}
+  - type: textarea
+    id: output
+    attributes: {label: "What you ran and what it printed"}
+    validations: {required: true}

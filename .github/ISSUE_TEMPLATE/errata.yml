@@ -1,0 +1,12 @@
+name: Erratum
+description: Report an error in the printed book
+labels: [erratum]
+body:
+  - type: input
+    id: location
+    attributes: {label: "Page and section", placeholder: "p. 212, Worked Example 15.2"}
+    validations: {required: true}
+  - type: textarea
+    id: error
+    attributes: {label: "What is wrong, and the correction"}
+    validations: {required: true}

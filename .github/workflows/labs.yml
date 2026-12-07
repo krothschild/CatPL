@@ -1,0 +1,39 @@
+name: labs
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"      # weekly, to catch upstream package changes
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/check_repo.py
+        env:
+          CATPL_FORBIDDEN: ${{ secrets.CATPL_FORBIDDEN }}   # private name list, kept out of the repository
+  labs-locked:
+    needs: guard
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -m pip install -r requirements-lock.txt
+      - run: python tools/run_labs.py
+  labs-latest:
+    needs: guard
+    runs-on: ubuntu-latest
+    continue-on-error: true       # informational: newest library versions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/run_labs.py

@@ -1,0 +1,21 @@
+HFC with DAA (upgrade)        7.30
+FTTH, XGS-PON (overbuild)     6.85
+5G FWA                        6.50
+LEO satellite                 5.20
+
+Weight at which the leader changes, varying one criterion:
+  capacity headroom : above 0.390, FTTH, XGS-PON (overbuild) leads
+  cost per home     : above 0.585, 5G FWA leads
+  time to deploy    : above 0.530, 5G FWA leads
+  availability      : above 0.415, FTTH, XGS-PON (overbuild) leads
+  energy per bit    : above 0.220, FTTH, XGS-PON (overbuild) leads
+  upgrade options   : above 0.270, FTTH, XGS-PON (overbuild) leads
+
+Probability each alternative ranks first:
+  HFC with DAA (upgrade)       64.3%
+  FTTH, XGS-PON (overbuild)    26.7%
+  5G FWA                        9.0%
+  LEO satellite                 0.1%
+
+power (parallel) 0.999995; end-to-end 0.999585; downtime 218 min/yr
+with beta = 10%: power 0.999896; end-to-end 0.999486; downtime 271 min/yr

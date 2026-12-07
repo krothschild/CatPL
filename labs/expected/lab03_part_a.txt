@@ -1,0 +1,1 @@
+16-QAM at 18 dB: symbol error rate = 0.0008

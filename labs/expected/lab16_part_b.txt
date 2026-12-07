@@ -1,0 +1,10 @@
+GPON -> XGS-PON -> 50G-PON (coexist each step)
+   total  171   NPV  136.2
+GPON -> 50G-PON leapfrog at year 3
+   total  178   NPV  135.9
+10G-EPON -> XGS-PON flash cutover (same wavelengths)
+   total  139   NPV  119.2
+10G-EPON -> XGS-PON by segmentation (spare fiber)
+   total  119   NPV  102.0
+10G-EPON -> 50G-PON leapfrog (non-overlapping wavelengths)
+   total  198   NPV  145.5

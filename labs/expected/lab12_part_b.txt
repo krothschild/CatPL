@@ -1,0 +1,14 @@
+accuracy: 0.933
+[[84  2  0  0  4]
+ [ 7 83  0  0  0]
+ [ 1  0 89  0  0]
+ [ 0  0  0 90  0]
+ [15  1  0  0 74]]
+feature importance: [0.063 0.249 0.205 0.254 0.229]
+decision-directed accuracy: 0.933
+trained model on harsher impairments: 0.73
+noise        symbol decision error rate: 0.000
+phase_noise  symbol decision error rate: 0.010
+compression  symbol decision error rate: 0.110
+iq_skew      symbol decision error rate: 0.245
+interferer   symbol decision error rate: 0.000

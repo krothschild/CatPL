@@ -1,0 +1,3 @@
+peak: range 19.95 m, velocity 5.17 m/s
+peak: range 45.00 m, velocity -12.18 m/s
+peak: range 45.60 m, velocity 7.91 m/s

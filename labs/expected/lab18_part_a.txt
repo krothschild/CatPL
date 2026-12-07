@@ -1,0 +1,8 @@
+state                    DS exhausts US exhausts lasts until start next by
+A sub-split 1 GHz                1.3         0.0         0.0           0.0
+C mid-split                      1.3         7.6         1.3           0.5
+D MPEG-4 video                   4.7         7.6         4.7           4.0
+E 1.2 GHz                        6.8         7.6         6.8           6.0
+F high-split                     6.8        12.1         6.8           6.0
+G video to IP                    8.4        12.1         8.4           7.6
+H 1.8 GHz, ultra-high           10.1        15.1        10.1           9.3

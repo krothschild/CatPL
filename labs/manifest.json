@@ -1,0 +1,5 @@
+{
+  "lab04/part_a.py": ["lab03/part_a.py"],
+  "lab12/part_b.py": ["lab12/part_a.py"],
+  "lab18/part_b.py": ["lab18/part_a.py"]
+}

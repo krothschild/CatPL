@@ -1,0 +1,2 @@
+true CFO 37.0 kHz, estimate 36.34 kHz, unambiguous range ±156.2 kHz
+final sampling offset: 0.35 samples (ideal 0)
